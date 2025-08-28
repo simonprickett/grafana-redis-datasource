@@ -15,6 +15,7 @@ export enum Redis {
   HMGET = 'hmget',
   INFO = 'info',
   LLEN = 'llen',
+  MEMORY_USAGE = 'memoryUsage',
   PFCOUNT = 'pfcount',
   TMSCAN = 'tmscan',
   SCARD = 'scard',
@@ -85,11 +86,15 @@ export const RedisCommands = [
   },
   { label: Redis.LLEN.toUpperCase(), 
     description: 'Returns the length of the list stored at key', 
-    value: Redis.LLEN 
+    value: Redis.LLEN, 
+  },
+  { label: 'MEMORY USAGE', 
+    description: 'Returns the number of bytes in RAM used to store a key and its value', 
+    value: Redis.MEMORY_USAGE,
   },
   { label: Redis.PFCOUNT.toUpperCase(), 
     description: 'Returns the approximate cardinality of the hyperloglog stored at key', 
-    value: Redis.PFCOUNT 
+    value: Redis.PFCOUNT, 
   },
   {
     label: Redis.TMSCAN.toUpperCase(),
