@@ -1,3 +1,4 @@
+import { RedisBloom, RedisBloomCommands } from './bloom';
 import { RedisGears, RedisGearsCommands } from './gears';
 import { RedisGraph, RedisGraphCommands } from './graph';
 import { RedisJson, RedisJsonCommands } from './json';
@@ -16,6 +17,7 @@ export const Commands = {
   [QueryTypeValue.GEARS]: RedisGearsCommands,
   [QueryTypeValue.GRAPH]: RedisGraphCommands,
   [QueryTypeValue.JSON]: RedisJsonCommands,
+  [QueryTypeValue.BLOOM]: RedisBloomCommands,
 };
 
 /**
@@ -33,6 +35,7 @@ export const CommandParameters = {
     Redis.HLEN,
     Redis.HMGET,
     Redis.LLEN,
+    Redis.PFCOUNT,
     Redis.SCARD,
     Redis.SMEMBERS,
     RedisTimeSeries.RANGE,

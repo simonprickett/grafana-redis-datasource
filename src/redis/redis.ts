@@ -15,6 +15,7 @@ export enum Redis {
   HMGET = 'hmget',
   INFO = 'info',
   LLEN = 'llen',
+  PFCOUNT = 'pfcount',
   TMSCAN = 'tmscan',
   SCARD = 'scard',
   SLOWLOG_GET = 'slowlogGet',
@@ -82,7 +83,14 @@ export const RedisCommands = [
     description: 'Returns information and statistics about the server',
     value: Redis.INFO,
   },
-  { label: Redis.LLEN.toUpperCase(), description: 'Returns the length of the list stored at key', value: Redis.LLEN },
+  { label: Redis.LLEN.toUpperCase(), 
+    description: 'Returns the length of the list stored at key', 
+    value: Redis.LLEN 
+  },
+  { label: Redis.PFCOUNT.toUpperCase(), 
+    description: 'Returns the approximate cardinality of the hyperloglog stored at key', 
+    value: Redis.PFCOUNT 
+  },
   {
     label: Redis.TMSCAN.toUpperCase(),
     description: 'Returns keys with types and memory usage (CAUSE LATENCY)',

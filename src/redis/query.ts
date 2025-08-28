@@ -11,6 +11,7 @@ export enum QueryTypeValue {
   GEARS = 'gears',
   GRAPH = 'graph',
   JSON = 'json',
+  BLOOM = 'bloom',
 }
 
 /**
@@ -19,7 +20,7 @@ export enum QueryTypeValue {
 export const QueryType: Array<SelectableValue<QueryTypeValue>> = [
   {
     label: 'Redis',
-    description: 'Hashes, Sets, Lists, Strings, Streams, etc.',
+    description: 'Hashes, Sets, Lists, Strings, Streams, Hyperloglog etc.',
     value: QueryTypeValue.REDIS,
   },
   {
@@ -47,6 +48,11 @@ export const QueryType: Array<SelectableValue<QueryTypeValue>> = [
     description: 'Time Series data structure',
     value: QueryTypeValue.TIMESERIES,
   },
+  {
+    label: 'RedisBloom',
+    description: 'Probabilistic data structures',
+    value: QueryTypeValue.BLOOM,
+  }
 ];
 
 /**
